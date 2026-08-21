@@ -2,7 +2,7 @@
 
 Landing page oficial de **ConectaVzla**, la app de mensajería venezolana que no te pide teléfono nuevo: **le da vida nueva al que ya tienes**.
 
-🔗 **Página en vivo:** https://ciromellado.github.io/conectavzla-landing/
+🔗 **Página en vivo:** https://ciromellado.github.io/conectavzla-landing2/
 📱 **App en vivo:** https://ciromellado.github.io/ConectaVzla/
 
 ---
