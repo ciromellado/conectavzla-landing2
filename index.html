@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Conecta Venezuela le da Nueva vida a tu Teléfono</title>
+<meta name="description" content="ConectaVzla no te pide teléfono nuevo: le da vida nueva al que ya tienes. Mensajería privada, ligera y hecha en Venezuela.">
+<style>
+    :root {
+        --azul: #0288D1;
+        --azul-oscuro: #01579B;
+        --verde: #075e54;
+        --verde-claro: #dcf8c6;
+        --rojo: #c0392b;
+        --texto: #263238;
+        --fondo: #f4f8fa;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        color: var(--texto);
+        background: var(--fondo);
+        line-height: 1.6;
+    }
+
+    /* ========== HÉROE ========== */
+    .heroe {
+        background: linear-gradient(135deg, var(--azul) 0%, var(--azul-oscuro) 100%);
+        color: #fff;
+        text-align: center;
+        padding: 70px 20px 60px;
+    }
+    .heroe h1 {
+        font-size: 2.2rem;
+        line-height: 1.25;
+        max-width: 700px;
+        margin: 0 auto 18px;
+    }
+    .heroe p {
+        font-size: 1.1rem;
+        max-width: 600px;
+        margin: 0 auto 30px;
+        opacity: 0.95;
+    }
+    .btn {
+        display: inline-block;
+        background: #25D366;
+        color: #fff;
+        font-weight: bold;
+        font-size: 1.05rem;
+        padding: 14px 32px;
+        border-radius: 50px;
+        text-decoration: none;
+        box-shadow: 0 4px 14px rgba(0,0,0,0.25);
+        transition: transform 0.15s;
+    }
+    .btn:hover { transform: scale(1.05); }
+
+    /* ========== SECCIONES ========== */
+    section { max-width: 900px; margin: 0 auto; padding: 50px 20px 10px; }
+    h2 { font-size: 1.6rem; margin-bottom: 24px; text-align: center; }
+
+    .tarjetas { display: grid; gap: 16px; }
+    .tarjeta {
+        background: #fff;
+        border-radius: 14px;
+        padding: 18px 20px;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        border-left: 6px solid #ccc;
+    }
+    .tarjeta strong { display: block; margin-bottom: 4px; font-size: 1.05rem; }
+
+    .antes .tarjeta { border-left-color: var(--rojo); }
+    .despues .tarjeta { border-left-color: #25D366; }
+
+    /* ========== TABLA ========== */
+    .tabla-contenedor { overflow-x: auto; border-radius: 14px; box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+    table { width: 100%; border-collapse: collapse; background: #fff; min-width: 520px; }
+    th, td { padding: 13px 16px; text-align: left; font-size: 0.95rem; }
+    th { background: var(--azul); color: #fff; }
+    tr:nth-child(even) { background: #eef6fb; }
+    td:nth-child(2) { color: var(--rojo); }
+    td:nth-child(3) { color: var(--verde); font-weight: bold; }
+
+    /* ========== FRASE ========== */
+    .frase {
+        text-align: center;
+        padding: 40px 20px;
+    }
+    .frase blockquote {
+        font-size: 1.5rem;
+        font-weight: bold;
+        color: var(--verde);
+        max-width: 700px;
+        margin: 0 auto;
+        line-height: 1.4;
+    }
+
+    /* ========== CIERRE ========== */
+    .cierre {
+        background: #fff;
+        border-radius: 14px;
+        padding: 26px;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        font-size: 1.05rem;
+        text-align: center;
+        margin-bottom: 40px;
+    }
+
+    /* ========== CTA FINAL ========== */
+    .cta-final { text-align: center; padding: 10px 20px 60px; }
+
+    footer {
+        background: var(--azul-oscuro);
+        color: #fff;
+        text-align: center;
+        padding: 22px;
+        font-size: 0.9rem;
+    }
+
+    @media (max-width: 600px) {
+        .heroe h1 { font-size: 1.6rem; }
+        .frase blockquote { font-size: 1.2rem; }
+    }
+</style>
+</head>
+<body>
+
+<!-- ========== HÉROE ========== -->
+<header class="heroe">
+    <h1>Conecta Venezuela le da Nueva vida a tu Teléfono</h1>
+    <p>Imagina un teléfono cualquiera de Venezuela: 16 GB, más de cinco años de uso, lleno de fotos y WhatsApp.</p>
+    <a class="btn" href="https://ciromellado.github.io/ConectaVzla/" target="_blank" rel="noopener">💚 Probar ConectaVzla ahora</a>
+</header>
+
+<!-- ========== ANTES ========== -->
+<section class="antes">
+    <h2>😮‍💨 La vida de ese móvil ANTES de ConectaVzla</h2>
+    <div class="tarjetas">
+        <div class="tarjeta"><strong>💾 Almacenamiento en rojo</strong> "Memoria casi llena" cada semana. Hay que borrar fotos para que quepan los chats.</div>
+        <div class="tarjeta"><strong>🐢 Lento y cansado</strong> Las apps de mensajería pesan de 500 a 800 MB, se traban, tardan en abrir, y consumen la batería.</div>
+        <div class="tarjeta"><strong>📢 Su número es público</strong> Para hablar con ese móvil hay que entregar su número al panadero, al vendedor de Marketplace, al desconocido. El número deja de ser suyo.</div>
+        <div class="tarjeta"><strong>🗄️ Si es viejo, es "inútil"</strong> Un teléfono de hace 5 años "ya no sirve para nada" y termina en un cajón.</div>
+    </div>
+</section>
+
+<!-- ========== DESPUÉS ========== -->
+<section class="despues">
+    <h2>💚 La vida de ese mismo móvil CON ConectaVzla</h2>
+    <div class="tarjetas">
+        <div class="tarjeta"><strong>😮‍💨 Respira</strong> ConectaVzla ocupa ~2 MB. El móvil ni lo siente. Deja de vivir en alerta de memoria.</div>
+        <div class="tarjeta"><strong>⚡ Vuela</strong> Abre en segundos incluso en el teléfono más humilde, porque no carga cientos de megas.</div>
+        <div class="tarjeta"><strong>🔐 Su número vuelve a ser suyo</strong> Chatea, y conoce gente sin entregar el número. El móvil deja de ser una vidriera y vuelve a ser una casa privada.</div>
+        <div class="tarjeta"><strong>📶 Los datos rinden</strong> Instala y usa la app gastando casi nada de megas, que en Venezuela valen oro.</div>
+        <div class="tarjeta"><strong>♻️ Y aquí está la magia</strong> Ese teléfono viejo del cajón revive. Con ConectaVzla, un móvil de hace 6 años vuelve a servir para hablar con la familia. Ya no es basura: es un puente.</div>
+    </div>
+</section>
+
+<!-- ========== TABLA ========== -->
+<section>
+    <h2>🔄 La transformación en una tabla</h2>
+    <div class="tabla-contenedor">
+        <table>
+            <tr><th>La vida del móvil</th><th>Antes</th><th>Con ConectaVzla</th></tr>
+            <tr><td>💾 Almacenamiento</td><td>Lleno, en rojo</td><td>Libre solo pesa (2 MB)</td></tr>
+            <tr><td>⚡ Velocidad</td><td>Lento, se traba</td><td>Rápido aunque sea viejo</td></tr>
+            <tr><td>📶 Datos</td><td>Se van en apps pesadas</td><td>Rinden mucho más</td></tr>
+            <tr><td>🔐 Número</td><td>Público, regalado</td><td>Privado, protegido</td></tr>
+            <tr><td>♻️ Teléfono viejo</td><td>"Inútil", al cajón</td><td>Revive y conecta a la familia</td></tr>
+        </table>
+    </div>
+</section>
+
+<!-- ========== FRASE ========== -->
+<section class="frase">
+    <blockquote>"ConectaVzla no te pide teléfono nuevo: le da vida nueva al que ya tienes."</blockquote>
+</section>
+
+<!-- ========== CIERRE ========== -->
+<section>
+    <div class="cierre">
+        Esa es la diferencia profunda. WhatsApp te empuja a comprar un móvil mejor cada vez.
+        ConectaVzla <strong>rescata el que tienes en la mano</strong> — y con él, rescata la conexión
+        de familias que no pueden darse el lujo de comprar lo último, pero sí de estar juntas.
+    </div>
+</section>
+
+<!-- ========== CTA FINAL ========== -->
+<div class="cta-final">
+    <a class="btn" href="https://ciromellado.github.io/ConectaVzla/" target="_blank" rel="noopener">📱 Dale vida nueva a tu teléfono</a>
+</div>
+
+<footer>
+    ConectaVzla · Hecho en Venezuela 🇻🇪 con ❤️ · Tus datos son tuyos: no se venden.
+</footer>
+
+</body>
+</html>
